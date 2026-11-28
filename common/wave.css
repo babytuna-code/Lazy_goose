@@ -23,11 +23,11 @@
 /* เนินหญ้า 2 ชั้น สีพื้นเรียบ (ไม่ไล่สี): ชั้นหลังเขียวเข้ม / ชั้นหน้าเขียวโทนเดิม + ลายจุดขาวแบบหัวการ์ด
    ขอบสีน้ำตาลเข้ม */
 .lg-wave .back {
-    fill: #7eb438;
+    fill: #018c55;
 }
 
 .lg-wave .fill {
-    fill: #beda56;
+    fill: #01a662;
 }
 
 /* ลายจุดขาวบนเนินชั้นหน้า (ตัดตามรูปคลื่นด้วย mask) */
@@ -118,7 +118,7 @@
     bottom: calc(var(--bh) * 0.1);
     height: var(--tree-h);
     aspect-ratio: 34 / 34;
-    background-image: url("../pics/la-tree.svg?v=20261119x");
+    background-image: url("../pics/la-tree.svg?v=20261128a");
 }
 
 .lg-grass {
@@ -126,7 +126,7 @@
     bottom: calc(var(--bh) * 0.1);
     height: calc(var(--tree-h) * 7 / 34 * 1.15);
     aspect-ratio: 22 / 7;
-    background-image: url("../pics/la-grass.svg?v=20261119x");
+    background-image: url("../pics/la-grass.svg?v=20261128a");
 }
 
 .lg-castle {
@@ -135,7 +135,7 @@
     visibility: hidden;                 /* theme.js วางบนผิวเนินแล้วจึงแสดง */
     height: calc(var(--daisy-h) * 0.95);
     aspect-ratio: 42 / 38;
-    background-image: url("../pics/la-castle.svg?v=20261119x");
+    background-image: url("../pics/la-castle.svg?v=20261128a");
 }
 
 /* ดอกเดซี่ก็อยู่หลังการ์ดเช่นกัน (อยู่หน้าปราสาท) */
@@ -178,8 +178,8 @@ html body .lg-daisies { z-index: 1 !important; }
 html,
 body {
     /* พื้นหลังแบบภาพตัวอย่าง: ครีมเหลือง + ก้อนเมฆเหลืองเรียบไม่มีเส้นขอบ อยู่นิ่ง (ภาพ la-sky.svg เต็มจอ) */
-    background-color: #fff2a6 !important;
-    background-image: url("../pics/la-sky.svg?v=20261119x") !important;
+    background-color: #ffdf70 !important;
+    background-image: url("../pics/la-sky.svg?v=20261128a") !important;
     background-repeat: no-repeat !important;
     background-size: cover !important;
     background-position: center !important;
