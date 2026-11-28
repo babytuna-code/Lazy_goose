@@ -752,7 +752,7 @@ html body .game-screen:has(.q-counter) .stack > .pill {
 
 .lg-cloud {
     aspect-ratio: 128 / 64;
-    background: url("../pics/la-cloud-white.svg?v=20261128a") center / contain no-repeat;
+    background: url("../pics/la-cloud-white.svg?v=20261128b") center / contain no-repeat;
 }
 
 /* =====================================================
@@ -800,15 +800,15 @@ html body .qp-line.qp-edge {
 
 html body .pb-track .progress-line.completed,
 html body .qp-line.done {
-    background: #018c55 !important;
+    background: #7eb438 !important;
 }
 
 html body .pb-track .step-circle.pb-correct,
 html body .qp-dot.ok {
-    background: #01703f !important;
+    background: #61912a !important;
 }
 
 html body .pb-track .step-circle.pb-link:focus-visible,
 html body .qp-dot:focus-visible {
-    outline-color: #01703f;
+    outline-color: #61912a;
 }
