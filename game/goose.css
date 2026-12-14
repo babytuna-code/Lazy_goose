@@ -383,3 +383,6 @@ body.goose-game {
 @keyframes ggPop { 0% { transform: scale(1.6); } 100% { transform: scale(1); } }
 .gg-tip i { font-style: normal; white-space: nowrap; }
 .gg-tip b { white-space: nowrap; }
+
+/* ลูกศรเป็นรูปวาด (ไม่ใช้ตัวอักษร ◀ ▶ ที่ iPhone แสดงเป็นอีโมจิสีฟ้า) */
+.gg-key { padding: 0; display: grid; place-items: center; }

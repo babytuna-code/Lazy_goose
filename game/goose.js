@@ -429,7 +429,7 @@
             add("<b>โจทย์</b> <i>หาคำตอบ</i><i>ที่ต้องเติม</i><i>ในช่องว่าง</i>", () => { const rs = [...eqBox.children].map(e => e.getBoundingClientRect()); return { left: Math.min(...rs.map(r => r.left)), top: Math.min(...rs.map(r => r.top)), right: Math.max(...rs.map(r => r.right)), bottom: Math.max(...rs.map(r => r.bottom)) }; }, "rect");
             add("<b>คำตอบ</b> <i>เลือกเก็บตัวเลข</i><i>ที่เป็นคำตอบ</i>", () => { const t = tiles.slice().sort((a, b) => (b.y - a.y) || (Math.abs(a.x - W / 2) - Math.abs(b.x - W / 2)))[0], { r, k } = scr(); return { left: r.left + (t.x - 4) * k, top: r.top + (t.y - 3) * k, right: r.left + (t.x + 18) * k, bottom: r.top + (t.y + 17) * k }; }, "rect");
             add("<b>ประตู</b> <i>เก็บคำตอบครบ</i> <i>ประตูจะเปิด</i>", () => { const { r, k } = scr(); return { left: r.left + (door.x - 2) * k, top: r.top + (door.y - 2) * k, right: r.left + (door.x + door.w + 2) * k, bottom: r.top + (door.y + door.h + 1) * k }; }, "rect");
-            add("<b>◀ ▶</b> เดิน &nbsp; <b>▲</b> กระโดด" + (isTouch ? "" : "<br><small>หรือใช้ปุ่มลูกศรบนคีย์บอร์ด</small>"), () => document.querySelector(".gg-move").getBoundingClientRect(), "keys");
+            add("<b>◀︎ ▶︎</b> เดิน &nbsp; <b>▲︎</b> กระโดด" + (isTouch ? "" : "<br><small>หรือใช้ปุ่มลูกศรบนคีย์บอร์ด</small>"), () => document.querySelector(".gg-move").getBoundingClientRect(), "keys");
             const go = mk("button", "gg-go", root);
             go.type = "button"; go.textContent = "เริ่มเล่น !";
             T.go = go;
